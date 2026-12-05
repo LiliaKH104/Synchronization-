@@ -66,7 +66,7 @@ int main(int argc, char *argv[])
 
     if (argc != 3)
     {
-        printf("Usage: ./bank <mutex|spin> <short|long>\n");
+        printf("Usage: ./p2 <mutex|spin> <short|long>\n");
         return 1;
     }
 
